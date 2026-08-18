@@ -1,0 +1,171 @@
+2026-08-10 09:08:21,170 [INFO] Telegram client ishga tushmoqda...
+2026-08-10 09:08:21,173 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2026-08-10 09:08:23,630 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2026-08-10 09:08:41,140 [INFO] ✅ Telegram'ga muvaffaqiyatli ulandi!
+2026-08-10 09:08:41,258 [INFO] 🚀 Kuzatuvdagi chat/kanal: [temp]
+2026-08-10 09:08:41,259 [INFO] ⏳ Xabarlar kutilmoqda... (linklarni ketma-ket tashlayverishingiz mumkin)
+2026-08-10 09:09:02,264 [INFO] Got difference for channel 3764035979 updates
+2026-08-10 09:09:02,268 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS4GP5jqS/ [00:00 -> 00:15]
+2026-08-10 09:09:02,270 [INFO] 📥 Navbatga qo'shildi (2 ta kutmoqda): https://vt.tiktok.com/ZS4nJ9QQV/ [00:00 -> 01:11]
+2026-08-10 09:09:02,277 [INFO] --- Klip #1 ishlov berilmoqda: https://vt.tiktok.com/ZS4GP5jqS/ [00:00 -> 00:15] ---
+2026-08-10 09:09:05,637 [INFO] [Metadata] OK
+2026-08-10 09:09:10,040 [INFO] [Download] OK
+2026-08-10 09:09:18,029 [INFO] [Trim] OK
+2026-08-10 09:09:30,420 [INFO] 📥 Navbatga qo'shildi (2 ta kutmoqda): https://vt.tiktok.com/ZS4nJyaHP/ [00:00 -> 02:13]
+2026-08-10 09:09:42,036 [INFO] 📥 Navbatga qo'shildi (3 ta kutmoqda): https://vt.tiktok.com/ZS4n1ofEQ/ [00:00 -> 02:15]
+2026-08-10 09:14:01,835 [INFO] Telegram client ishga tushmoqda...
+2026-08-10 09:14:01,835 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2026-08-10 09:14:01,935 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2026-08-10 09:14:02,835 [INFO] ✅ Telegram'ga muvaffaqiyatli ulandi!
+2026-08-10 09:14:02,952 [INFO] 🚀 Kuzatuvdagi chat/kanal: [temp]
+2026-08-10 09:14:02,953 [INFO] ⏳ Xabarlar kutilmoqda... (linklarni ketma-ket tashlayverishingiz mumkin)
+2026-08-10 09:14:33,524 [INFO] Got difference for channel 3764035979 updates
+2026-08-10 09:14:33,527 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS4nJ9QQV/ [00:00 -> 01:11]
+2026-08-10 09:14:33,535 [INFO] --- Klip #1 ishlov berilmoqda: https://vt.tiktok.com/ZS4nJ9QQV/ [00:00 -> 01:11] ---
+2026-08-10 09:14:37,404 [INFO] [Metadata] OK
+2026-08-10 09:14:41,971 [INFO] [Download] OK
+2026-08-10 09:14:56,725 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS4nJyaHP/ [00:00 -> 02:13]
+2026-08-10 09:14:59,145 [INFO] [Trim] OK
+2026-08-10 09:15:30,561 [INFO] [Song] OK
+2026-08-10 09:15:30,563 [INFO] [Groq Rank] OK: Neymar
+2026-08-10 09:16:37,797 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=down, rotate=False)
+2026-08-10 09:16:37,802 [INFO] ✅ Klip saqlandi (1/3).
+2026-08-10 09:16:37,827 [INFO] --- Klip #2 ishlov berilmoqda: https://vt.tiktok.com/ZS4nJyaHP/ [00:00 -> 02:13] ---
+2026-08-10 09:16:41,013 [INFO] [Metadata] OK
+2026-08-10 09:16:45,806 [INFO] [Download] OK
+2026-08-10 09:17:21,472 [INFO] [Trim] OK
+2026-08-10 09:17:46,091 [INFO] [Song] OK
+2026-08-10 09:17:46,093 [INFO] [Groq Rank] OK: Mbappe
+2026-08-10 09:19:25,950 [INFO] [Effects] OK (speed=1.2, mirror=False, zoom=True, grain=True, pitch=down, rotate=False)
+2026-08-10 09:19:25,956 [INFO] ✅ Klip saqlandi (2/3).
+2026-08-10 09:19:57,515 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS4n1ofEQ/ [00:00 -> 02:15]
+2026-08-10 09:19:57,538 [INFO] --- Klip #3 ishlov berilmoqda: https://vt.tiktok.com/ZS4n1ofEQ/ [00:00 -> 02:15] ---
+2026-08-10 09:20:00,482 [INFO] [Metadata] OK
+2026-08-10 09:20:05,357 [INFO] [Download] OK
+2026-08-10 09:20:38,602 [INFO] [Trim] OK
+2026-08-10 09:22:30,484 [INFO] [Song] OK
+2026-08-10 09:22:30,486 [INFO] [Groq Rank] OK: Cristianoronaldo
+2026-08-10 09:23:42,357 [INFO] [Effects] OK (speed=1.2, mirror=False, zoom=True, grain=True, pitch=down, rotate=False)
+2026-08-10 09:23:42,360 [INFO] ✅ Klip saqlandi (3/3).
+2026-08-10 09:23:42,361 [INFO] 🎯 3 ta klip yig'ildi! Yakuniy render boshlanmoqda...
+2026-08-10 09:23:42,361 [INFO] [MLT] Shablon tayyorlanmoqda... (temp: football)
+2026-08-10 09:26:44,120 [INFO] [MLT] OK
+2026-08-10 09:26:44,121 [INFO] [Render] Render boshlanmoqda...
+2026-08-10 09:30:21,580 [INFO] [Render] OK
+2026-08-10 09:30:21,581 [INFO] [Audio] title: C:\Users\User\OneDrive\Рабочий стол\football edits\telegram_edit_bot\Assets\ranking_the_best_football_edits.mp3
+2026-08-10 09:30:21,581 [INFO] [Audio] ding: C:\Users\User\OneDrive\Рабочий стол\football edits\telegram_edit_bot\Assets\ding-sound-effect_2.mp3
+2026-08-10 09:30:21,582 [INFO] [Audio] subscribe: C:\Users\User\OneDrive\Рабочий стол\football edits\telegram_edit_bot\Assets\subscribe_for_more.mp3
+2026-08-10 09:30:21,583 [INFO] [Audio] Intro/outro audiolar qo'shilmoqda...
+2026-08-10 09:30:23,209 [INFO] [Audio] OK
+2026-08-10 09:30:23,210 [INFO] 🎉 MUVAFFAQIYATLI YAKUNLANDI: C:\Users\User\OneDrive\Рабочий стол\football edits\telegram_edit_bot\Finished\final_video_20260810_092342.mp4
+2026-08-10 09:30:23,211 [INFO] 🧹 Vaqtinchalik fayllar tozalanmoqda...
+2026-08-10 09:30:23,292 [INFO] 🧹 Tozalash yakunlandi!
+2026-08-10 09:33:06,729 [WARNING] Server closed the connection: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-10 09:33:06,747 [INFO] Connection closed while receiving data: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-10 09:33:06,753 [INFO] Closing current connection to begin reconnect...
+2026-08-10 09:33:06,760 [INFO] <class 'ConnectionAbortedError'> during disconnect: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-10 09:33:06,765 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2026-08-10 09:33:06,839 [WARNING] Attempt 1 at connecting failed: PermissionError: [WinError 5] Отказано в доступе
+2026-08-10 09:33:08,095 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2026-08-11 10:52:34,833 [INFO] Telegram client ishga tushmoqda...
+2026-08-11 10:52:34,837 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2026-08-11 10:52:37,641 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2026-08-11 10:52:50,603 [INFO] ✅ Telegram'ga muvaffaqiyatli ulandi!
+2026-08-11 10:52:50,959 [INFO] 🚀 Kuzatuvdagi chat/kanal: [temp]
+2026-08-11 10:52:50,960 [INFO] ⏳ Xabarlar kutilmoqda... (linklarni ketma-ket tashlayverishingiz mumkin)
+2026-08-11 10:53:00,376 [INFO] Got difference for channel 3764035979 updates
+2026-08-11 10:53:00,377 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://www.tiktok.com/@alex.10.alex.1/video/7670489326521699604?is_from_webapp=1&sender_device=pc&web_id=7672639111546635808 [00:00 -> 00:12]
+2026-08-11 10:53:00,399 [INFO] --- Klip #1 ishlov berilmoqda: https://www.tiktok.com/@alex.10.alex.1/video/7670489326521699604?is_from_webapp=1&sender_device=pc&web_id=7672639111546635808 [00:00 -> 00:12] ---
+2026-08-11 10:53:03,013 [INFO] [Metadata] OK
+2026-08-11 10:53:05,637 [INFO] [Download] OK
+2026-08-11 10:53:07,413 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://www.tiktok.com/@lynxinho1/video/7671188569431592222?is_from_webapp=1&sender_device=pc&web_id=7672639111546635808 [00:00 -> 00:12]
+2026-08-11 10:53:09,205 [INFO] [Trim] OK
+2026-08-11 10:53:13,801 [INFO] 📥 Navbatga qo'shildi (2 ta kutmoqda): https://www.tiktok.com/@neymel.jr/video/7671668596061261059?is_from_webapp=1&sender_device=pc&web_id=7672639111546635808 [00:00 -> 01:16]
+2026-08-11 10:53:23,281 [INFO] [Song] OK
+2026-08-11 10:53:23,283 [INFO] [Groq Rank] OK: Football
+2026-08-11 10:54:03,580 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=up, rotate=True)
+2026-08-11 10:54:03,590 [INFO] ✅ Klip saqlandi (1/3).
+2026-08-11 10:54:03,630 [INFO] --- Klip #2 ishlov berilmoqda: https://www.tiktok.com/@lynxinho1/video/7671188569431592222?is_from_webapp=1&sender_device=pc&web_id=7672639111546635808 [00:00 -> 00:12] ---
+2026-08-11 10:54:05,774 [INFO] [Metadata] OK
+2026-08-11 10:54:08,968 [INFO] [Download] OK
+2026-08-11 10:54:38,283 [INFO] [Trim] OK
+2026-08-11 10:55:22,864 [INFO] [Song] OK
+2026-08-11 10:55:22,865 [INFO] [Groq Rank] OK: Dortmund
+2026-08-11 10:56:26,189 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=up, rotate=False)
+2026-08-11 10:56:26,201 [INFO] ✅ Klip saqlandi (2/3).
+2026-08-11 10:56:26,226 [INFO] --- Klip #3 ishlov berilmoqda: https://www.tiktok.com/@neymel.jr/video/7671668596061261059?is_from_webapp=1&sender_device=pc&web_id=7672639111546635808 [00:00 -> 01:16] ---
+2026-08-11 10:56:27,987 [INFO] [Metadata] OK
+2026-08-11 10:56:31,380 [INFO] [Download] OK
+2026-08-11 10:57:46,689 [INFO] [Trim] OK
+2026-08-11 10:58:05,207 [INFO] [Song] OK
+2026-08-11 10:58:05,208 [INFO] [Groq Rank] OK: Neymel
+2026-08-11 11:00:53,044 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=up, rotate=False)
+2026-08-11 11:00:53,056 [INFO] ✅ Klip saqlandi (3/3).
+2026-08-11 11:00:53,057 [INFO] 🎯 3 ta klip yig'ildi! Yakuniy render boshlanmoqda...
+2026-08-11 11:00:53,058 [INFO] [MLT] Shablon tayyorlanmoqda... (temp: football)
+2026-08-11 11:06:33,759 [INFO] [MLT] OK
+2026-08-11 11:06:33,759 [INFO] [Render] Render boshlanmoqda...
+2026-08-11 11:12:57,397 [INFO] [Render] OK
+2026-08-11 11:12:57,397 [INFO] [Audio] title: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Assets\ranking_the_best_football_edits.mp3
+2026-08-11 11:12:57,398 [INFO] [Audio] ding: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Assets\ding-sound-effect_2.mp3
+2026-08-11 11:12:57,399 [INFO] [Audio] subscribe: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Assets\subscribe_for_more.mp3
+2026-08-11 11:12:57,399 [INFO] [Audio] Intro/outro audiolar qo'shilmoqda...
+2026-08-11 11:13:01,983 [INFO] [Audio] OK
+2026-08-11 11:13:01,984 [INFO] 🎉 MUVAFFAQIYATLI YAKUNLANDI: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Finished\final_video_20260811_110053.mp4
+2026-08-11 11:13:01,990 [INFO] 🧹 Vaqtinchalik fayllar tozalanmoqda...
+2026-08-11 11:13:02,069 [INFO] 🧹 Tozalash yakunlandi!
+2026-08-11 20:54:01,623 [INFO] Telegram client ishga tushmoqda...
+2026-08-11 20:54:01,624 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2026-08-11 20:54:01,777 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2026-08-11 20:54:02,783 [INFO] ✅ Telegram'ga muvaffaqiyatli ulandi!
+2026-08-11 20:54:03,024 [INFO] 🚀 Kuzatuvdagi chat/kanal: [temp]
+2026-08-11 20:54:03,025 [INFO] ⏳ Xabarlar kutilmoqda... (linklarni ketma-ket tashlayverishingiz mumkin)
+2026-08-11 20:57:25,497 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS43FD6jE/ [00:00 -> 00:10]
+2026-08-11 20:57:25,523 [INFO] --- Klip #1 ishlov berilmoqda: https://vt.tiktok.com/ZS43FD6jE/ [00:00 -> 00:10] ---
+2026-08-11 20:57:30,188 [INFO] [Metadata] OK
+2026-08-11 20:57:49,271 [INFO] [Download] OK
+2026-08-11 20:58:04,055 [INFO] [Trim] OK
+2026-08-11 20:58:33,511 [INFO] [Song] OK
+2026-08-11 20:58:33,512 [INFO] [Groq Rank] OK: Cristianoronaldo
+2026-08-11 20:59:48,357 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=up, rotate=False)
+2026-08-11 20:59:48,368 [INFO] ✅ Klip saqlandi (1/3).
+2026-08-11 21:00:45,453 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS43FPd7u/ [00:00 -> 02:13]
+2026-08-11 21:00:45,512 [INFO] --- Klip #2 ishlov berilmoqda: https://vt.tiktok.com/ZS43FPd7u/ [00:00 -> 02:13] ---
+2026-08-11 21:00:50,105 [INFO] [Metadata] OK
+2026-08-11 21:00:58,788 [INFO] [Download] OK
+2026-08-11 21:01:34,893 [INFO] [Trim] OK
+2026-08-11 21:02:00,838 [INFO] [Song] OK
+2026-08-11 21:02:00,839 [INFO] [Groq Rank] OK: Football
+2026-08-11 21:03:02,592 [INFO] 📥 Navbatga qo'shildi (1 ta kutmoqda): https://vt.tiktok.com/ZS43YRGxg/ [00:00 -> 00:14]
+2026-08-11 21:03:09,114 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=down, rotate=False)
+2026-08-11 21:03:09,119 [INFO] ✅ Klip saqlandi (2/3).
+2026-08-11 21:03:09,152 [INFO] --- Klip #3 ishlov berilmoqda: https://vt.tiktok.com/ZS43YRGxg/ [00:00 -> 00:14] ---
+2026-08-11 21:03:12,611 [INFO] [Metadata] OK
+2026-08-11 21:03:19,487 [INFO] [Download] OK
+2026-08-11 21:03:51,957 [INFO] [Trim] OK
+2026-08-11 21:04:18,750 [INFO] [Song] OK
+2026-08-11 21:04:18,751 [INFO] [Groq Rank] OK: Football
+2026-08-11 21:05:29,098 [INFO] [Effects] OK (speed=1.1, mirror=False, zoom=True, grain=True, pitch=up, rotate=True)
+2026-08-11 21:05:29,103 [INFO] ✅ Klip saqlandi (3/3).
+2026-08-11 21:05:29,104 [INFO] 🎯 3 ta klip yig'ildi! Yakuniy render boshlanmoqda...
+2026-08-11 21:05:29,104 [INFO] [MLT] Shablon tayyorlanmoqda... (temp: football)
+2026-08-11 21:09:02,941 [INFO] Got difference for account updates
+2026-08-11 21:09:39,380 [INFO] [MLT] OK
+2026-08-11 21:09:39,381 [INFO] [Render] Render boshlanmoqda...
+2026-08-11 21:14:20,939 [INFO] [Render] OK
+2026-08-11 21:14:20,941 [INFO] [Audio] title: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Assets\ranking_the_best_football_edits.mp3
+2026-08-11 21:14:20,942 [INFO] [Audio] ding: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Assets\ding-sound-effect_2.mp3
+2026-08-11 21:14:20,946 [INFO] [Audio] subscribe: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Assets\subscribe_for_more.mp3
+2026-08-11 21:14:20,948 [INFO] [Audio] Intro/outro audiolar qo'shilmoqda...
+2026-08-11 21:14:23,587 [INFO] [Audio] OK
+2026-08-11 21:14:23,589 [INFO] 🎉 MUVAFFAQIYATLI YAKUNLANDI: C:\Users\User\OneDrive\Рабочий стол\Football Edits\telegram_edit_bot\Finished\final_video_20260811_210529.mp4
+2026-08-11 21:14:23,593 [INFO] 🧹 Vaqtinchalik fayllar tozalanmoqda...
+2026-08-11 21:14:23,653 [INFO] 🧹 Tozalash yakunlandi!
+2026-08-11 21:21:07,921 [WARNING] Server closed the connection: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-11 21:21:08,142 [INFO] Connection closed while receiving data: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-11 21:21:08,199 [INFO] Closing current connection to begin reconnect...
+2026-08-11 21:21:08,243 [INFO] <class 'ConnectionAbortedError'> during disconnect: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-08-11 21:21:08,257 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2026-08-11 21:21:08,272 [WARNING] Attempt 1 at connecting failed: PermissionError: [WinError 5] Отказано в доступе
+2026-08-11 21:21:09,388 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2026-08-11 21:24:03,755 [INFO] Got difference for channel 1982326061 updates
