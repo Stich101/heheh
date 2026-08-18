@@ -1,0 +1,7 @@
+python-dotenv
+telethon
+yt-dlp
+groq
+requests
+imageio-ffmpeg
+Pillow

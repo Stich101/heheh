@@ -1,0 +1,85 @@
+{
+  "channel": "jjk",
+  "display_name": "JJK",
+  "ranking_prefix": "TOP 3",
+  "default_subject": "JJK Fights",
+  "assets": {
+    "background": "backgrounds/background.png",
+    "header": "header/header.png",
+    "logo": "header/logo.png",
+    "intro_audio": "intro/intro.mp3",
+    "ding": "ding/ding.mp3",
+    "outro_audio": "cta/cta.mp3",
+    "watermark": "watermark/watermark.png",
+    "font": "fonts/main.ttf"
+  },
+  "timing": {
+    "canvas_w": 1080,
+    "canvas_h": 1920,
+    "fps": 60,
+    "intro_ms": 900,
+    "clip_min_s": 4.0,
+    "clip_max_s": 10.0,
+    "rank_reveal_ms": 450,
+    "transition_ms": 250,
+    "song_fade_ms": 500,
+    "intro_duck_volume": 0.0,
+    "intro_duck_ramp_ms": 500,
+    "ding_volume": 0.6,
+    "outro_duck_volume": 0.3
+  },
+  "pip": { "x": 0, "y": 470, "w": 1080, "h": 1210 },
+  "overlays": {
+    "header": {
+      "x": 0,
+      "y": 64,
+      "w": 1080,
+      "line_gap": 6,
+      "lines": [
+        { "text": "Ranking the best", "size": 64, "color": "#FFFFFF" },
+        { "text": "$SUBJECT", "size": 92, "color": "#E3242B" },
+        { "text": "Edits", "size": 76, "color": "#FFFFFF" },
+        { "text": "(wait for the last one)", "size": 48, "color": "#F5D20B" }
+      ]
+    },
+    "ranking": {
+      "x": 44,
+      "y": 500,
+      "w": 1080,
+      "row_height": 64,
+      "row_gap": 6,
+      "number_width": 90,
+      "number_gap": 14,
+      "number_size": 66,
+      "name_size": 58,
+      "colors": { "1": "#FFD93B", "2": "#2B9BFF", "3": "#FF3B3B" },
+      "name_color": "#FFFFFF"
+    },
+    "footer": {
+      "x": 40,
+      "y": 1652,
+      "w": 1000,
+      "song_size": 72,
+      "song_color": "#FFFFFF",
+      "song_prefix": "Song:",
+      "cc_size": 62,
+      "cc_color": "#FFFFFF",
+      "cc_prefix": "CC:@",
+      "line_gap": 14
+    },
+    "watermark": {
+      "x": 0,
+      "y": 1560,
+      "w": 1080,
+      "h": 60,
+      "text": "nevinranks",
+      "size": 44,
+      "color": "#FFFFFF"
+    },
+    "comments": { "x": 60, "y": 1480, "w": 960, "h": 150 },
+    "comment_box": "_shared/comment_box/comment_box.png",
+    "comment_font_max": 58,
+    "comment_font_min": 30,
+    "comment_max_lines": 2
+  }
+}

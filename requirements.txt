@@ -1,0 +1,20 @@
+# RankForge - runtime dependencies
+# Python 3.9+ on Windows
+Telethon==1.36.0
+# Speeds up MTProto crypto and reduces the chance of falling behind on fast
+# message bursts over an unstable connection (e.g. VPN). Falls back to pure
+# Python automatically if the wheel can't build, so it's safe to always list.
+cryptg>=0.4.0
+# yt-dlp's curl_cffi impersonation support is version-locked: yt-dlp checks
+# the installed curl_cffi version against its own internally supported range,
+# which changes between yt-dlp releases. Pinning curl_cffi separately (e.g.
+# curl_cffi>=0.7.1) can silently install a version yt-dlp reports as
+# "(unsupported)" with zero available impersonate targets - TikTok downloads
+# then fail every time with "Impersonate target ... is not available".
+# Installing via yt-dlp's own [curl-cffi] extra lets pip resolve the correct
+# matching pair automatically. Do NOT list curl_cffi as a separate pin below.
+yt-dlp[curl-cffi]>=2025.1.1
+python-dotenv>=1.0.1
+requests>=2.31.0
+google-generativeai>=0.7.0
+Pillow>=10.0.0
